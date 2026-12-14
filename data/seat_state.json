@@ -50,8 +50,8 @@
       "to_date": "30/12/2026"
     },
     "[\"central\",\"jaipur\",\"advanced (icitss) mcs course\",\"AdvICITSSMCS__JAIPUR_95\"]": {
-      "available_seats": 27,
-      "changed_at": "2026-12-13T20:29:03+05:30",
+      "available_seats": 25,
+      "changed_at": "2026-12-15T04:54:21+05:30",
       "last_notified_seats": 34,
       "notification_pending": false,
       "to_date": "07/01/2027"
